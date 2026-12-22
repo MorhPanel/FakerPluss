@@ -1,0 +1,2 @@
+const row: string = `WF	Mikaele|Sosefo|Atelea|Charles|Frédéric~Frederic|Lafaele|Munipoese|Otilone|Paino|Petelo|Ronny|Samuele|Soane|Soane Paulo|Lolésio~Lolesio	Lauriane|Lavinia|Malia Kialiki|Palatina|Sandrine		Baudry|Fiakaifonu|Gaveau|Kanimoa Née Tagane~Kanimoa Nee Tagane|Keletolona|Kulimoetoke|Lagikula|Leleivai|Mailagi|Motuku|Muliakaaka|Seo|Tagane|Tauhavili|Taukolo|Tialetagi Epouse Verge|Tokotuu|Toluafe|Tukumuli|Ugatai|Vaitootai|Vanai|Vergé~Verge|Tuita`;
+export default row;

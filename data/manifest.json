@@ -1,0 +1,1641 @@
+{
+  "countries_count": 231,
+  "total_first_names": 1872903,
+  "total_last_names": 2179297,
+  "unique_first_names": 772733,
+  "unique_last_names": 1289935,
+  "distinct_first_spellings": 773721,
+  "distinct_last_spellings": 1292543,
+  "countries": {
+    "AD": {
+      "male": 147,
+      "female": 84,
+      "unisex": 1,
+      "first_total": 232,
+      "last_total": 191
+    },
+    "AE": {
+      "male": 12365,
+      "female": 5393,
+      "unisex": 2434,
+      "first_total": 20192,
+      "last_total": 14125
+    },
+    "AF": {
+      "male": 7683,
+      "female": 921,
+      "unisex": 552,
+      "first_total": 9156,
+      "last_total": 9856
+    },
+    "AG": {
+      "male": 134,
+      "female": 42,
+      "unisex": 0,
+      "first_total": 176,
+      "last_total": 121
+    },
+    "AI": {
+      "male": 3,
+      "female": 0,
+      "unisex": 0,
+      "first_total": 3,
+      "last_total": 3
+    },
+    "AL": {
+      "male": 5828,
+      "female": 3312,
+      "unisex": 1582,
+      "first_total": 10722,
+      "last_total": 10110
+    },
+    "AM": {
+      "male": 520,
+      "female": 358,
+      "unisex": 3,
+      "first_total": 881,
+      "last_total": 969
+    },
+    "AO": {
+      "male": 5543,
+      "female": 3307,
+      "unisex": 919,
+      "first_total": 9769,
+      "last_total": 9861
+    },
+    "AR": {
+      "male": 6810,
+      "female": 6624,
+      "unisex": 1078,
+      "first_total": 14512,
+      "last_total": 27796
+    },
+    "AS": {
+      "male": 27,
+      "female": 6,
+      "unisex": 0,
+      "first_total": 33,
+      "last_total": 33
+    },
+    "AT": {
+      "male": 14391,
+      "female": 13152,
+      "unisex": 1824,
+      "first_total": 29367,
+      "last_total": 19884
+    },
+    "AU": {
+      "male": 4717,
+      "female": 7361,
+      "unisex": 703,
+      "first_total": 12781,
+      "last_total": 11452
+    },
+    "AW": {
+      "male": 25,
+      "female": 14,
+      "unisex": 0,
+      "first_total": 39,
+      "last_total": 30
+    },
+    "AZ": {
+      "male": 6023,
+      "female": 2662,
+      "unisex": 1207,
+      "first_total": 9892,
+      "last_total": 9600
+    },
+    "BA": {
+      "male": 74,
+      "female": 39,
+      "unisex": 0,
+      "first_total": 113,
+      "last_total": 114
+    },
+    "BB": {
+      "male": 241,
+      "female": 76,
+      "unisex": 0,
+      "first_total": 317,
+      "last_total": 248
+    },
+    "BD": {
+      "male": 6873,
+      "female": 2766,
+      "unisex": 1131,
+      "first_total": 10770,
+      "last_total": 10075
+    },
+    "BE": {
+      "male": 9582,
+      "female": 8931,
+      "unisex": 1607,
+      "first_total": 20120,
+      "last_total": 19475
+    },
+    "BF": {
+      "male": 1177,
+      "female": 390,
+      "unisex": 199,
+      "first_total": 1766,
+      "last_total": 1360
+    },
+    "BG": {
+      "male": 5588,
+      "female": 5161,
+      "unisex": 987,
+      "first_total": 11736,
+      "last_total": 11022
+    },
+    "BH": {
+      "male": 7300,
+      "female": 2126,
+      "unisex": 680,
+      "first_total": 10106,
+      "last_total": 9814
+    },
+    "BI": {
+      "male": 2248,
+      "female": 1311,
+      "unisex": 680,
+      "first_total": 4239,
+      "last_total": 4615
+    },
+    "BJ": {
+      "male": 257,
+      "female": 99,
+      "unisex": 3,
+      "first_total": 359,
+      "last_total": 180
+    },
+    "BL": {
+      "male": 10,
+      "female": 9,
+      "unisex": 0,
+      "first_total": 19,
+      "last_total": 17
+    },
+    "BM": {
+      "male": 87,
+      "female": 21,
+      "unisex": 0,
+      "first_total": 108,
+      "last_total": 99
+    },
+    "BN": {
+      "male": 4930,
+      "female": 3334,
+      "unisex": 1488,
+      "first_total": 9752,
+      "last_total": 9583
+    },
+    "BO": {
+      "male": 6888,
+      "female": 5528,
+      "unisex": 925,
+      "first_total": 13341,
+      "last_total": 10492
+    },
+    "BR": {
+      "male": 45020,
+      "female": 54401,
+      "unisex": 3562,
+      "first_total": 102983,
+      "last_total": 18272
+    },
+    "BS": {
+      "male": 220,
+      "female": 33,
+      "unisex": 0,
+      "first_total": 253,
+      "last_total": 216
+    },
+    "BT": {
+      "male": 15,
+      "female": 12,
+      "unisex": 1,
+      "first_total": 28,
+      "last_total": 22
+    },
+    "BW": {
+      "male": 4048,
+      "female": 2924,
+      "unisex": 2960,
+      "first_total": 9932,
+      "last_total": 10332
+    },
+    "BY": {
+      "male": 369,
+      "female": 235,
+      "unisex": 1,
+      "first_total": 605,
+      "last_total": 1865
+    },
+    "BZ": {
+      "male": 142,
+      "female": 55,
+      "unisex": 0,
+      "first_total": 197,
+      "last_total": 126
+    },
+    "CA": {
+      "male": 14472,
+      "female": 18027,
+      "unisex": 3491,
+      "first_total": 35990,
+      "last_total": 35249
+    },
+    "CD": {
+      "male": 445,
+      "female": 215,
+      "unisex": 2,
+      "first_total": 662,
+      "last_total": 243
+    },
+    "CF": {
+      "male": 152,
+      "female": 33,
+      "unisex": 0,
+      "first_total": 185,
+      "last_total": 75
+    },
+    "CG": {
+      "male": 276,
+      "female": 77,
+      "unisex": 2,
+      "first_total": 355,
+      "last_total": 170
+    },
+    "CH": {
+      "male": 29813,
+      "female": 33813,
+      "unisex": 1204,
+      "first_total": 64830,
+      "last_total": 17749
+    },
+    "CI": {
+      "male": 380,
+      "female": 213,
+      "unisex": 3,
+      "first_total": 596,
+      "last_total": 302
+    },
+    "CK": {
+      "male": 20,
+      "female": 13,
+      "unisex": 0,
+      "first_total": 33,
+      "last_total": 124
+    },
+    "CL": {
+      "male": 9269,
+      "female": 9404,
+      "unisex": 1587,
+      "first_total": 20260,
+      "last_total": 13235
+    },
+    "CM": {
+      "male": 5542,
+      "female": 3852,
+      "unisex": 3144,
+      "first_total": 12538,
+      "last_total": 11504
+    },
+    "CN": {
+      "male": 5317,
+      "female": 3917,
+      "unisex": 1988,
+      "first_total": 11222,
+      "last_total": 11743
+    },
+    "CO": {
+      "male": 10049,
+      "female": 10183,
+      "unisex": 2363,
+      "first_total": 22595,
+      "last_total": 12064
+    },
+    "CR": {
+      "male": 4565,
+      "female": 4861,
+      "unisex": 843,
+      "first_total": 10269,
+      "last_total": 9929
+    },
+    "CU": {
+      "male": 795,
+      "female": 599,
+      "unisex": 4,
+      "first_total": 1398,
+      "last_total": 1408
+    },
+    "CV": {
+      "male": 152,
+      "female": 57,
+      "unisex": 0,
+      "first_total": 209,
+      "last_total": 100
+    },
+    "CW": {
+      "male": 47,
+      "female": 9,
+      "unisex": 0,
+      "first_total": 56,
+      "last_total": 55
+    },
+    "CY": {
+      "male": 4277,
+      "female": 3643,
+      "unisex": 1135,
+      "first_total": 9055,
+      "last_total": 10404
+    },
+    "CZ": {
+      "male": 4042,
+      "female": 3880,
+      "unisex": 1257,
+      "first_total": 9179,
+      "last_total": 12910
+    },
+    "DE": {
+      "male": 11744,
+      "female": 9139,
+      "unisex": 2000,
+      "first_total": 22883,
+      "last_total": 60939
+    },
+    "DJ": {
+      "male": 2338,
+      "female": 1228,
+      "unisex": 642,
+      "first_total": 4208,
+      "last_total": 4038
+    },
+    "DK": {
+      "male": 16472,
+      "female": 19418,
+      "unisex": 2363,
+      "first_total": 38253,
+      "last_total": 16476
+    },
+    "DM": {
+      "male": 127,
+      "female": 47,
+      "unisex": 0,
+      "first_total": 174,
+      "last_total": 117
+    },
+    "DO": {
+      "male": 493,
+      "female": 273,
+      "unisex": 3,
+      "first_total": 769,
+      "last_total": 582
+    },
+    "DZ": {
+      "male": 7696,
+      "female": 4215,
+      "unisex": 3029,
+      "first_total": 14940,
+      "last_total": 15348
+    },
+    "EC": {
+      "male": 5370,
+      "female": 4083,
+      "unisex": 645,
+      "first_total": 10098,
+      "last_total": 9846
+    },
+    "EE": {
+      "male": 3583,
+      "female": 3391,
+      "unisex": 749,
+      "first_total": 7723,
+      "last_total": 13705
+    },
+    "EG": {
+      "male": 7506,
+      "female": 5215,
+      "unisex": 3029,
+      "first_total": 15750,
+      "last_total": 13086
+    },
+    "ER": {
+      "male": 88,
+      "female": 28,
+      "unisex": 0,
+      "first_total": 116,
+      "last_total": 84
+    },
+    "ES": {
+      "male": 29533,
+      "female": 29979,
+      "unisex": 2702,
+      "first_total": 62214,
+      "last_total": 32132
+    },
+    "ET": {
+      "male": 3203,
+      "female": 935,
+      "unisex": 882,
+      "first_total": 5020,
+      "last_total": 4202
+    },
+    "FI": {
+      "male": 11859,
+      "female": 12359,
+      "unisex": 1538,
+      "first_total": 25756,
+      "last_total": 23338
+    },
+    "FJ": {
+      "male": 745,
+      "female": 504,
+      "unisex": 327,
+      "first_total": 1576,
+      "last_total": 2149
+    },
+    "FK": {
+      "male": 1,
+      "female": 0,
+      "unisex": 0,
+      "first_total": 1,
+      "last_total": 1
+    },
+    "FM": {
+      "male": 12,
+      "female": 9,
+      "unisex": 0,
+      "first_total": 21,
+      "last_total": 19
+    },
+    "FO": {
+      "male": 61,
+      "female": 52,
+      "unisex": 0,
+      "first_total": 113,
+      "last_total": 100
+    },
+    "FR": {
+      "male": 30810,
+      "female": 30551,
+      "unisex": 4853,
+      "first_total": 66214,
+      "last_total": 277544
+    },
+    "GA": {
+      "male": 181,
+      "female": 62,
+      "unisex": 0,
+      "first_total": 243,
+      "last_total": 89
+    },
+    "GB": {
+      "male": 33926,
+      "female": 46489,
+      "unisex": 3282,
+      "first_total": 83697,
+      "last_total": 34633
+    },
+    "GD": {
+      "male": 30,
+      "female": 16,
+      "unisex": 0,
+      "first_total": 46,
+      "last_total": 39
+    },
+    "GE": {
+      "male": 5180,
+      "female": 3009,
+      "unisex": 1429,
+      "first_total": 9618,
+      "last_total": 10329
+    },
+    "GF": {
+      "male": 1137,
+      "female": 1229,
+      "unisex": 8,
+      "first_total": 2374,
+      "last_total": 1224
+    },
+    "GG": {
+      "male": 19,
+      "female": 8,
+      "unisex": 0,
+      "first_total": 27,
+      "last_total": 9
+    },
+    "GH": {
+      "male": 5932,
+      "female": 2719,
+      "unisex": 2276,
+      "first_total": 10927,
+      "last_total": 10411
+    },
+    "GI": {
+      "male": 9,
+      "female": 8,
+      "unisex": 0,
+      "first_total": 17,
+      "last_total": 1
+    },
+    "GL": {
+      "male": 66,
+      "female": 51,
+      "unisex": 1,
+      "first_total": 118,
+      "last_total": 104
+    },
+    "GM": {
+      "male": 104,
+      "female": 57,
+      "unisex": 1,
+      "first_total": 162,
+      "last_total": 99
+    },
+    "GN": {
+      "male": 193,
+      "female": 52,
+      "unisex": 0,
+      "first_total": 245,
+      "last_total": 124
+    },
+    "GP": {
+      "male": 1551,
+      "female": 1901,
+      "unisex": 70,
+      "first_total": 3522,
+      "last_total": 5150
+    },
+    "GQ": {
+      "male": 141,
+      "female": 57,
+      "unisex": 1,
+      "first_total": 199,
+      "last_total": 78
+    },
+    "GR": {
+      "male": 5552,
+      "female": 4194,
+      "unisex": 625,
+      "first_total": 10371,
+      "last_total": 12608
+    },
+    "GT": {
+      "male": 5919,
+      "female": 4686,
+      "unisex": 845,
+      "first_total": 11450,
+      "last_total": 9062
+    },
+    "GU": {
+      "male": 44,
+      "female": 22,
+      "unisex": 0,
+      "first_total": 66,
+      "last_total": 62
+    },
+    "GW": {
+      "male": 89,
+      "female": 21,
+      "unisex": 0,
+      "first_total": 110,
+      "last_total": 61
+    },
+    "GY": {
+      "male": 170,
+      "female": 71,
+      "unisex": 0,
+      "first_total": 241,
+      "last_total": 204
+    },
+    "HK": {
+      "male": 4829,
+      "female": 5087,
+      "unisex": 2448,
+      "first_total": 12364,
+      "last_total": 9239
+    },
+    "HN": {
+      "male": 1329,
+      "female": 958,
+      "unisex": 249,
+      "first_total": 2536,
+      "last_total": 1998
+    },
+    "HR": {
+      "male": 5124,
+      "female": 3405,
+      "unisex": 1463,
+      "first_total": 9992,
+      "last_total": 9409
+    },
+    "HT": {
+      "male": 3273,
+      "female": 2255,
+      "unisex": 806,
+      "first_total": 6334,
+      "last_total": 5251
+    },
+    "HU": {
+      "male": 4362,
+      "female": 3099,
+      "unisex": 2668,
+      "first_total": 10129,
+      "last_total": 12650
+    },
+    "ID": {
+      "male": 6755,
+      "female": 3567,
+      "unisex": 1422,
+      "first_total": 11744,
+      "last_total": 10630
+    },
+    "IE": {
+      "male": 4340,
+      "female": 4359,
+      "unisex": 1209,
+      "first_total": 9908,
+      "last_total": 13302
+    },
+    "IL": {
+      "male": 6147,
+      "female": 5366,
+      "unisex": 1250,
+      "first_total": 12763,
+      "last_total": 14987
+    },
+    "IM": {
+      "male": 16,
+      "female": 11,
+      "unisex": 0,
+      "first_total": 27,
+      "last_total": 8
+    },
+    "IN": {
+      "male": 12129,
+      "female": 4632,
+      "unisex": 1614,
+      "first_total": 18375,
+      "last_total": 14964
+    },
+    "IQ": {
+      "male": 7475,
+      "female": 3498,
+      "unisex": 2332,
+      "first_total": 13305,
+      "last_total": 10876
+    },
+    "IR": {
+      "male": 6548,
+      "female": 3006,
+      "unisex": 1059,
+      "first_total": 10613,
+      "last_total": 12268
+    },
+    "IS": {
+      "male": 3302,
+      "female": 3172,
+      "unisex": 344,
+      "first_total": 6818,
+      "last_total": 5227
+    },
+    "IT": {
+      "male": 14545,
+      "female": 12084,
+      "unisex": 4471,
+      "first_total": 31100,
+      "last_total": 44968
+    },
+    "JE": {
+      "male": 11,
+      "female": 12,
+      "unisex": 0,
+      "first_total": 23,
+      "last_total": 3
+    },
+    "JM": {
+      "male": 4695,
+      "female": 5271,
+      "unisex": 1306,
+      "first_total": 11272,
+      "last_total": 9662
+    },
+    "JO": {
+      "male": 4941,
+      "female": 3668,
+      "unisex": 1045,
+      "first_total": 9654,
+      "last_total": 9662
+    },
+    "JP": {
+      "male": 6813,
+      "female": 3293,
+      "unisex": 1308,
+      "first_total": 11414,
+      "last_total": 11883
+    },
+    "KE": {
+      "male": 481,
+      "female": 304,
+      "unisex": 2,
+      "first_total": 787,
+      "last_total": 640
+    },
+    "KG": {
+      "male": 150,
+      "female": 80,
+      "unisex": 3,
+      "first_total": 233,
+      "last_total": 207
+    },
+    "KH": {
+      "male": 334,
+      "female": 167,
+      "unisex": 157,
+      "first_total": 658,
+      "last_total": 813
+    },
+    "KI": {
+      "male": 45,
+      "female": 11,
+      "unisex": 0,
+      "first_total": 56,
+      "last_total": 46
+    },
+    "KM": {
+      "male": 36,
+      "female": 14,
+      "unisex": 0,
+      "first_total": 50,
+      "last_total": 48
+    },
+    "KN": {
+      "male": 79,
+      "female": 33,
+      "unisex": 0,
+      "first_total": 112,
+      "last_total": 84
+    },
+    "KP": {
+      "male": 475,
+      "female": 206,
+      "unisex": 9,
+      "first_total": 690,
+      "last_total": 124
+    },
+    "KR": {
+      "male": 8026,
+      "female": 1802,
+      "unisex": 1073,
+      "first_total": 10901,
+      "last_total": 2649
+    },
+    "KW": {
+      "male": 9078,
+      "female": 4645,
+      "unisex": 1802,
+      "first_total": 15525,
+      "last_total": 12315
+    },
+    "KY": {
+      "male": 29,
+      "female": 9,
+      "unisex": 1,
+      "first_total": 39,
+      "last_total": 38
+    },
+    "KZ": {
+      "male": 6264,
+      "female": 4760,
+      "unisex": 736,
+      "first_total": 11760,
+      "last_total": 11820
+    },
+    "LA": {
+      "male": 44,
+      "female": 14,
+      "unisex": 0,
+      "first_total": 58,
+      "last_total": 50
+    },
+    "LB": {
+      "male": 4794,
+      "female": 3897,
+      "unisex": 1373,
+      "first_total": 10064,
+      "last_total": 10081
+    },
+    "LC": {
+      "male": 109,
+      "female": 44,
+      "unisex": 1,
+      "first_total": 154,
+      "last_total": 89
+    },
+    "LI": {
+      "male": 266,
+      "female": 138,
+      "unisex": 1,
+      "first_total": 405,
+      "last_total": 237
+    },
+    "LK": {
+      "male": 567,
+      "female": 274,
+      "unisex": 2,
+      "first_total": 843,
+      "last_total": 296
+    },
+    "LR": {
+      "male": 150,
+      "female": 39,
+      "unisex": 0,
+      "first_total": 189,
+      "last_total": 157
+    },
+    "LS": {
+      "male": 61,
+      "female": 18,
+      "unisex": 0,
+      "first_total": 79,
+      "last_total": 57
+    },
+    "LT": {
+      "male": 4803,
+      "female": 3734,
+      "unisex": 1059,
+      "first_total": 9596,
+      "last_total": 8997
+    },
+    "LU": {
+      "male": 5017,
+      "female": 2895,
+      "unisex": 1460,
+      "first_total": 9372,
+      "last_total": 9855
+    },
+    "LV": {
+      "male": 627,
+      "female": 421,
+      "unisex": 1,
+      "first_total": 1049,
+      "last_total": 1219
+    },
+    "LY": {
+      "male": 5830,
+      "female": 2978,
+      "unisex": 1540,
+      "first_total": 10348,
+      "last_total": 10298
+    },
+    "MA": {
+      "male": 8177,
+      "female": 4178,
+      "unisex": 2919,
+      "first_total": 15274,
+      "last_total": 15483
+    },
+    "MC": {
+      "male": 140,
+      "female": 57,
+      "unisex": 0,
+      "first_total": 197,
+      "last_total": 161
+    },
+    "MD": {
+      "male": 2013,
+      "female": 1668,
+      "unisex": 1092,
+      "first_total": 4773,
+      "last_total": 10400
+    },
+    "ME": {
+      "male": 203,
+      "female": 93,
+      "unisex": 0,
+      "first_total": 296,
+      "last_total": 222
+    },
+    "MF": {
+      "male": 11,
+      "female": 9,
+      "unisex": 0,
+      "first_total": 20,
+      "last_total": 23
+    },
+    "MG": {
+      "male": 208,
+      "female": 75,
+      "unisex": 1,
+      "first_total": 284,
+      "last_total": 141
+    },
+    "MH": {
+      "male": 24,
+      "female": 63,
+      "unisex": 0,
+      "first_total": 87,
+      "last_total": 80
+    },
+    "MK": {
+      "male": 419,
+      "female": 316,
+      "unisex": 3,
+      "first_total": 738,
+      "last_total": 364
+    },
+    "ML": {
+      "male": 193,
+      "female": 73,
+      "unisex": 0,
+      "first_total": 266,
+      "last_total": 132
+    },
+    "MM": {
+      "male": 72,
+      "female": 36,
+      "unisex": 1,
+      "first_total": 109,
+      "last_total": 73
+    },
+    "MN": {
+      "male": 241,
+      "female": 89,
+      "unisex": 7,
+      "first_total": 337,
+      "last_total": 283
+    },
+    "MO": {
+      "male": 3915,
+      "female": 3606,
+      "unisex": 1479,
+      "first_total": 9000,
+      "last_total": 9182
+    },
+    "MQ": {
+      "male": 1309,
+      "female": 1633,
+      "unisex": 62,
+      "first_total": 3004,
+      "last_total": 5293
+    },
+    "MR": {
+      "male": 108,
+      "female": 53,
+      "unisex": 0,
+      "first_total": 161,
+      "last_total": 38
+    },
+    "MS": {
+      "male": 3,
+      "female": 0,
+      "unisex": 0,
+      "first_total": 3,
+      "last_total": 3
+    },
+    "MT": {
+      "male": 4035,
+      "female": 2454,
+      "unisex": 848,
+      "first_total": 7337,
+      "last_total": 9793
+    },
+    "MU": {
+      "male": 4817,
+      "female": 3803,
+      "unisex": 1391,
+      "first_total": 10011,
+      "last_total": 10592
+    },
+    "MV": {
+      "male": 5560,
+      "female": 1914,
+      "unisex": 1206,
+      "first_total": 8680,
+      "last_total": 9319
+    },
+    "MW": {
+      "male": 189,
+      "female": 67,
+      "unisex": 0,
+      "first_total": 256,
+      "last_total": 92
+    },
+    "MX": {
+      "male": 11273,
+      "female": 16872,
+      "unisex": 2730,
+      "first_total": 30875,
+      "last_total": 13910
+    },
+    "MY": {
+      "male": 11431,
+      "female": 9613,
+      "unisex": 4900,
+      "first_total": 25944,
+      "last_total": 16041
+    },
+    "MZ": {
+      "male": 36,
+      "female": 18,
+      "unisex": 0,
+      "first_total": 54,
+      "last_total": 144
+    },
+    "NA": {
+      "male": 4338,
+      "female": 3623,
+      "unisex": 2483,
+      "first_total": 10444,
+      "last_total": 10566
+    },
+    "NC": {
+      "male": 309,
+      "female": 322,
+      "unisex": 0,
+      "first_total": 631,
+      "last_total": 755
+    },
+    "NE": {
+      "male": 100,
+      "female": 27,
+      "unisex": 0,
+      "first_total": 127,
+      "last_total": 98
+    },
+    "NF": {
+      "male": 1,
+      "female": 0,
+      "unisex": 0,
+      "first_total": 1,
+      "last_total": 1
+    },
+    "NG": {
+      "male": 7080,
+      "female": 3741,
+      "unisex": 4756,
+      "first_total": 15577,
+      "last_total": 13144
+    },
+    "NI": {
+      "male": 247,
+      "female": 129,
+      "unisex": 0,
+      "first_total": 376,
+      "last_total": 266
+    },
+    "NL": {
+      "male": 7886,
+      "female": 7593,
+      "unisex": 1844,
+      "first_total": 17323,
+      "last_total": 20214
+    },
+    "NO": {
+      "male": 5148,
+      "female": 4268,
+      "unisex": 500,
+      "first_total": 9916,
+      "last_total": 19176
+    },
+    "NP": {
+      "male": 510,
+      "female": 420,
+      "unisex": 28,
+      "first_total": 958,
+      "last_total": 276
+    },
+    "NR": {
+      "male": 60,
+      "female": 19,
+      "unisex": 0,
+      "first_total": 79,
+      "last_total": 53
+    },
+    "NZ": {
+      "male": 523,
+      "female": 577,
+      "unisex": 8,
+      "first_total": 1108,
+      "last_total": 5873
+    },
+    "OM": {
+      "male": 9952,
+      "female": 2985,
+      "unisex": 1291,
+      "first_total": 14228,
+      "last_total": 11399
+    },
+    "PA": {
+      "male": 4676,
+      "female": 6042,
+      "unisex": 794,
+      "first_total": 11512,
+      "last_total": 9778
+    },
+    "PE": {
+      "male": 9615,
+      "female": 8547,
+      "unisex": 1675,
+      "first_total": 19837,
+      "last_total": 11843
+    },
+    "PF": {
+      "male": 452,
+      "female": 441,
+      "unisex": 3,
+      "first_total": 896,
+      "last_total": 834
+    },
+    "PG": {
+      "male": 206,
+      "female": 108,
+      "unisex": 0,
+      "first_total": 314,
+      "last_total": 169
+    },
+    "PH": {
+      "male": 4563,
+      "female": 5550,
+      "unisex": 1805,
+      "first_total": 11918,
+      "last_total": 11787
+    },
+    "PK": {
+      "male": 607,
+      "female": 208,
+      "unisex": 537,
+      "first_total": 1352,
+      "last_total": 789
+    },
+    "PL": {
+      "male": 20428,
+      "female": 13557,
+      "unisex": 2655,
+      "first_total": 36640,
+      "last_total": 317531
+    },
+    "PM": {
+      "male": 33,
+      "female": 27,
+      "unisex": 0,
+      "first_total": 60,
+      "last_total": 122
+    },
+    "PR": {
+      "male": 3092,
+      "female": 5591,
+      "unisex": 783,
+      "first_total": 9466,
+      "last_total": 9551
+    },
+    "PS": {
+      "male": 5243,
+      "female": 4609,
+      "unisex": 1247,
+      "first_total": 11099,
+      "last_total": 12134
+    },
+    "PT": {
+      "male": 8329,
+      "female": 8343,
+      "unisex": 598,
+      "first_total": 17270,
+      "last_total": 12241
+    },
+    "PW": {
+      "male": 41,
+      "female": 22,
+      "unisex": 0,
+      "first_total": 63,
+      "last_total": 46
+    },
+    "PY": {
+      "male": 433,
+      "female": 189,
+      "unisex": 0,
+      "first_total": 622,
+      "last_total": 493
+    },
+    "QA": {
+      "male": 9745,
+      "female": 1921,
+      "unisex": 1000,
+      "first_total": 12666,
+      "last_total": 11156
+    },
+    "RE": {
+      "male": 1936,
+      "female": 2475,
+      "unisex": 29,
+      "first_total": 4440,
+      "last_total": 4967
+    },
+    "RO": {
+      "male": 1136,
+      "female": 783,
+      "unisex": 23,
+      "first_total": 1942,
+      "last_total": 9680
+    },
+    "RS": {
+      "male": 5644,
+      "female": 2996,
+      "unisex": 1268,
+      "first_total": 9908,
+      "last_total": 8524
+    },
+    "RU": {
+      "male": 8617,
+      "female": 4965,
+      "unisex": 996,
+      "first_total": 14578,
+      "last_total": 26160
+    },
+    "RW": {
+      "male": 166,
+      "female": 106,
+      "unisex": 0,
+      "first_total": 272,
+      "last_total": 77
+    },
+    "SA": {
+      "male": 16863,
+      "female": 9349,
+      "unisex": 5057,
+      "first_total": 31269,
+      "last_total": 19260
+    },
+    "SB": {
+      "male": 110,
+      "female": 64,
+      "unisex": 0,
+      "first_total": 174,
+      "last_total": 127
+    },
+    "SC": {
+      "male": 110,
+      "female": 47,
+      "unisex": 0,
+      "first_total": 157,
+      "last_total": 108
+    },
+    "SD": {
+      "male": 6734,
+      "female": 3278,
+      "unisex": 1111,
+      "first_total": 11123,
+      "last_total": 10139
+    },
+    "SE": {
+      "male": 16508,
+      "female": 4838,
+      "unisex": 759,
+      "first_total": 22105,
+      "last_total": 19773
+    },
+    "SG": {
+      "male": 7056,
+      "female": 5980,
+      "unisex": 2586,
+      "first_total": 15622,
+      "last_total": 11136
+    },
+    "SI": {
+      "male": 7907,
+      "female": 6463,
+      "unisex": 1130,
+      "first_total": 15500,
+      "last_total": 10219
+    },
+    "SK": {
+      "male": 380,
+      "female": 388,
+      "unisex": 0,
+      "first_total": 768,
+      "last_total": 2717
+    },
+    "SL": {
+      "male": 141,
+      "female": 53,
+      "unisex": 0,
+      "first_total": 194,
+      "last_total": 114
+    },
+    "SM": {
+      "male": 289,
+      "female": 55,
+      "unisex": 0,
+      "first_total": 344,
+      "last_total": 456
+    },
+    "SN": {
+      "male": 312,
+      "female": 155,
+      "unisex": 1,
+      "first_total": 468,
+      "last_total": 231
+    },
+    "SO": {
+      "male": 71,
+      "female": 48,
+      "unisex": 0,
+      "first_total": 119,
+      "last_total": 66
+    },
+    "SR": {
+      "male": 345,
+      "female": 171,
+      "unisex": 3,
+      "first_total": 519,
+      "last_total": 367
+    },
+    "SS": {
+      "male": 36,
+      "female": 21,
+      "unisex": 0,
+      "first_total": 57,
+      "last_total": 27
+    },
+    "ST": {
+      "male": 68,
+      "female": 17,
+      "unisex": 0,
+      "first_total": 85,
+      "last_total": 67
+    },
+    "SV": {
+      "male": 530,
+      "female": 377,
+      "unisex": 62,
+      "first_total": 969,
+      "last_total": 849
+    },
+    "SX": {
+      "male": 0,
+      "female": 1,
+      "unisex": 0,
+      "first_total": 1,
+      "last_total": 1
+    },
+    "SY": {
+      "male": 5598,
+      "female": 4212,
+      "unisex": 1318,
+      "first_total": 11128,
+      "last_total": 10756
+    },
+    "SZ": {
+      "male": 64,
+      "female": 19,
+      "unisex": 0,
+      "first_total": 83,
+      "last_total": 45
+    },
+    "TC": {
+      "male": 2,
+      "female": 0,
+      "unisex": 0,
+      "first_total": 2,
+      "last_total": 2
+    },
+    "TD": {
+      "male": 100,
+      "female": 30,
+      "unisex": 0,
+      "first_total": 130,
+      "last_total": 53
+    },
+    "TG": {
+      "male": 147,
+      "female": 54,
+      "unisex": 1,
+      "first_total": 202,
+      "last_total": 79
+    },
+    "TH": {
+      "male": 706,
+      "female": 496,
+      "unisex": 76,
+      "first_total": 1278,
+      "last_total": 952
+    },
+    "TJ": {
+      "male": 115,
+      "female": 46,
+      "unisex": 0,
+      "first_total": 161,
+      "last_total": 112
+    },
+    "TL": {
+      "male": 150,
+      "female": 62,
+      "unisex": 0,
+      "first_total": 212,
+      "last_total": 86
+    },
+    "TM": {
+      "male": 1754,
+      "female": 1199,
+      "unisex": 191,
+      "first_total": 3144,
+      "last_total": 7765
+    },
+    "TN": {
+      "male": 5380,
+      "female": 2903,
+      "unisex": 2168,
+      "first_total": 10451,
+      "last_total": 11180
+    },
+    "TO": {
+      "male": 82,
+      "female": 12,
+      "unisex": 0,
+      "first_total": 94,
+      "last_total": 59
+    },
+    "TR": {
+      "male": 7419,
+      "female": 3557,
+      "unisex": 1803,
+      "first_total": 12779,
+      "last_total": 12305
+    },
+    "TT": {
+      "male": 368,
+      "female": 166,
+      "unisex": 0,
+      "first_total": 534,
+      "last_total": 426
+    },
+    "TV": {
+      "male": 79,
+      "female": 4,
+      "unisex": 0,
+      "first_total": 83,
+      "last_total": 69
+    },
+    "TW": {
+      "male": 4854,
+      "female": 4357,
+      "unisex": 1170,
+      "first_total": 10381,
+      "last_total": 9934
+    },
+    "TZ": {
+      "male": 436,
+      "female": 164,
+      "unisex": 1,
+      "first_total": 601,
+      "last_total": 627
+    },
+    "UA": {
+      "male": 696,
+      "female": 467,
+      "unisex": 4,
+      "first_total": 1167,
+      "last_total": 3647
+    },
+    "UG": {
+      "male": 341,
+      "female": 200,
+      "unisex": 6,
+      "first_total": 547,
+      "last_total": 296
+    },
+    "US": {
+      "male": 44209,
+      "female": 65964,
+      "unisex": 5546,
+      "first_total": 115719,
+      "last_total": 182888
+    },
+    "UY": {
+      "male": 6532,
+      "female": 7771,
+      "unisex": 1102,
+      "first_total": 15405,
+      "last_total": 13097
+    },
+    "UZ": {
+      "male": 326,
+      "female": 226,
+      "unisex": 0,
+      "first_total": 552,
+      "last_total": 645
+    },
+    "VA": {
+      "male": 32,
+      "female": 3,
+      "unisex": 0,
+      "first_total": 35,
+      "last_total": 23
+    },
+    "VC": {
+      "male": 131,
+      "female": 62,
+      "unisex": 0,
+      "first_total": 193,
+      "last_total": 152
+    },
+    "VE": {
+      "male": 824,
+      "female": 597,
+      "unisex": 5,
+      "first_total": 1426,
+      "last_total": 1397
+    },
+    "VG": {
+      "male": 23,
+      "female": 4,
+      "unisex": 0,
+      "first_total": 27,
+      "last_total": 27
+    },
+    "VI": {
+      "male": 102,
+      "female": 24,
+      "unisex": 0,
+      "first_total": 126,
+      "last_total": 132
+    },
+    "VN": {
+      "male": 219,
+      "female": 107,
+      "unisex": 14,
+      "first_total": 340,
+      "last_total": 208
+    },
+    "VU": {
+      "male": 106,
+      "female": 25,
+      "unisex": 0,
+      "first_total": 131,
+      "last_total": 63
+    },
+    "WF": {
+      "male": 15,
+      "female": 5,
+      "unisex": 0,
+      "first_total": 20,
+      "last_total": 24
+    },
+    "WS": {
+      "male": 132,
+      "female": 35,
+      "unisex": 0,
+      "first_total": 167,
+      "last_total": 99
+    },
+    "YE": {
+      "male": 6807,
+      "female": 1177,
+      "unisex": 605,
+      "first_total": 8589,
+      "last_total": 9600
+    },
+    "YT": {
+      "male": 1044,
+      "female": 1038,
+      "unisex": 3,
+      "first_total": 2085,
+      "last_total": 345
+    },
+    "ZA": {
+      "male": 10639,
+      "female": 11359,
+      "unisex": 4822,
+      "first_total": 26820,
+      "last_total": 20119
+    },
+    "ZM": {
+      "male": 275,
+      "female": 100,
+      "unisex": 4,
+      "first_total": 379,
+      "last_total": 199
+    },
+    "ZW": {
+      "male": 402,
+      "female": 173,
+      "unisex": 2,
+      "first_total": 577,
+      "last_total": 435
+    }
+  },
+  "normalization": {
+    "scope": "Per ISO locale, one shared given-name index and a separate surname index.",
+    "display": "NFKC, collapsed whitespace, 2-36 code points or one Han ideograph, Hangul syllable, Hiragana or Katakana letter. Letters and attached marks only, separated by single spaces. Internal hyphens become spaces; apostrophes are removed.",
+    "filter": "Reject initials and uppercase canonical Roman numerals before title casing. Keep non-uppercase two-letter names. Reject longer Roman numerals except div, dix, lii, liv, lix, mii, mix in name casing. Reject titles, placeholders, invalid separators, digits, symbols and known noise.",
+    "comparison": "Casefold; remove spaces, decompose with NFD and strip nonspacing accents on Latin, Greek, Cyrillic, Arabic and Hebrew letters. Fold ł/ø/đ/ð/ı/ħ/þ and æ/œ to Latin equivalents, then ae/oe/ue to a/o/u. Keep different scripts and romanizations separate.",
+    "representative": "Prefer plain two-letter Roman-pattern names such as Li and Xi when observed. Otherwise prefer more accented or special Latin letters, then the first observed in male, female, unisex order or surname source order. Preserve cluster order.",
+    "gender": "Any cluster spanning multiple gender groups is listed once in unisex.",
+    "global_counts": "total counts sum country entries. unique counts use NFKC, whitespace collapse and casefold across countries; distinct spellings count exact display strings."
+  },
+  "raw_records_processed": {
+    "first_seen": 2817361,
+    "last_seen": 3684854
+  }
+}

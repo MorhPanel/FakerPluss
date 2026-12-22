@@ -1,0 +1,754 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FakerPluss — Real Names Across 231 Countries</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  :root {
+    --bg: #0a0a0f;
+    --surface: #111118;
+    --surface2: #181822;
+    --border: #232333;
+    --border-hi: #35354d;
+    --text: #e8e8f0;
+    --muted: #7c7c96;
+    --accent: #39d353;
+    --accent-dim: rgba(57, 211, 83, 0.14);
+    --accent2: #58efff;
+    --accent3: #a371f7;
+    --ease: cubic-bezier(0.22, 1, 0.36, 1);
+  }
+  body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    min-height: 100vh;
+    background-image:
+      linear-gradient(var(--border) 1px, transparent 1px),
+      linear-gradient(90deg, var(--border) 1px, transparent 1px);
+    background-size: 40px 40px;
+    padding: 40px 20px 64px;
+    overflow-x: hidden;
+  }
+  .container { max-width: 1000px; margin: 0 auto; display: grid; gap: 16px; }
+  .header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    flex-wrap: wrap;
+    padding-bottom: 6px;
+  }
+  .brand { display: flex; align-items: center; gap: 14px; }
+  .logo-badge {
+    width: 44px;
+    height: 44px;
+    border-radius: 11px;
+    background: var(--surface2);
+    border: 1px solid var(--border-hi);
+    display: grid;
+    place-items: center;
+    color: var(--accent);
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-weight: 700;
+    font-size: 18px;
+    flex-shrink: 0;
+    box-shadow: 0 0 24px rgba(57, 211, 83, 0.12);
+  }
+  h1 {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-size: 24px;
+    font-weight: 700;
+    letter-spacing: -0.025em;
+    line-height: 1.15;
+  }
+  .subtitle { font-size: 12px; color: var(--muted); margin-top: 5px; }
+  .header-links { display: flex; gap: 10px; flex-wrap: wrap; }
+  .pill-link {
+    height: 40px;
+    text-decoration: none;
+    color: var(--text);
+    background: var(--surface);
+    border: 1px solid var(--border);
+    padding: 0 15px;
+    border-radius: 9px;
+    font: inherit;
+    font-size: 12px;
+    font-weight: 500;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    cursor: pointer;
+    transition: border-color .2s var(--ease), background .2s var(--ease), transform .15s var(--ease);
+  }
+  .pill-link:hover {
+    border-color: var(--accent2);
+    background: rgba(88, 239, 255, 0.08);
+    transform: translateY(-1px);
+  }
+  .pill-link.primary {
+    background: var(--accent);
+    color: #070b08;
+    border-color: var(--accent);
+    font-weight: 700;
+  }
+  .pill-link.primary:hover {
+    background: #4ae664;
+    border-color: #4ae664;
+  }
+  .stats-row {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 12px;
+  }
+  .stat-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 11px;
+    padding: 16px 18px;
+    position: relative;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+  }
+  .stat-card::before {
+    content: "";
+    position: absolute;
+    inset: 0 0 auto 0;
+    height: 2px;
+    background: linear-gradient(90deg, var(--accent), var(--accent2), var(--accent3));
+    opacity: 0.75;
+  }
+  .stat-val {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-variant-numeric: tabular-nums;
+    font-size: 24px;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+    color: var(--text);
+    line-height: 1.1;
+  }
+  .stat-lbl { font-size: 11px; color: var(--muted); margin-top: 6px; text-transform: uppercase; letter-spacing: 0.06em; }
+  .card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 22px;
+    box-shadow: 0 18px 48px rgba(0, 0, 0, 0.45);
+    display: grid;
+    gap: 18px;
+  }
+  .controls {
+    display: grid;
+    grid-template-columns: minmax(0, 1.8fr) auto auto minmax(148px, auto);
+    gap: 12px;
+    align-items: end;
+  }
+  .field { min-width: 0; }
+  .field label {
+    display: block;
+    font-size: 11px;
+    color: var(--muted);
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    margin-bottom: 7px;
+  }
+  .dropdown { position: relative; }
+  .dd-trigger {
+    width: 100%;
+    height: 44px;
+    background: var(--surface2);
+    border: 1px solid var(--border-hi);
+    border-radius: 9px;
+    color: var(--text);
+    font: inherit;
+    font-size: 13px;
+    padding: 0 14px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    cursor: pointer;
+    transition: border-color .2s var(--ease), box-shadow .2s var(--ease), background .2s var(--ease);
+  }
+  .dd-trigger span {
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+  .dd-trigger:hover { border-color: #4b4b6b; }
+  .dd-trigger[aria-expanded="true"] {
+    border-color: var(--accent);
+    box-shadow: 0 0 0 3px var(--accent-dim);
+  }
+  .dd-chevron {
+    width: 16px;
+    height: 16px;
+    color: var(--muted);
+    flex-shrink: 0;
+    transition: transform .22s var(--ease), color .2s var(--ease);
+  }
+  .dd-trigger[aria-expanded="true"] .dd-chevron {
+    transform: rotate(180deg);
+    color: var(--accent);
+  }
+  .dd-menu {
+    position: absolute;
+    top: calc(100% + 8px);
+    left: 0;
+    right: 0;
+    z-index: 40;
+    background: #14141d;
+    border: 1px solid var(--border-hi);
+    border-radius: 11px;
+    box-shadow: 0 22px 48px rgba(0, 0, 0, 0.72);
+    overflow: hidden;
+    transform-origin: top center;
+    animation: ddIn .18s var(--ease);
+  }
+  .dd-menu[hidden] { display: none; }
+  @keyframes ddIn {
+    from { opacity: 0; transform: translateY(-6px) scale(0.985); }
+    to { opacity: 1; transform: translateY(0) scale(1); }
+  }
+  .dd-search-wrap {
+    padding: 8px;
+    border-bottom: 1px solid var(--border);
+  }
+  .dd-search {
+    width: 100%;
+    height: 36px;
+    background: var(--bg);
+    border: 1px solid var(--border);
+    border-radius: 7px;
+    padding: 0 10px;
+    color: var(--text);
+    font: inherit;
+    font-size: 12px;
+    outline: none;
+  }
+  .dd-search:focus { border-color: var(--accent2); }
+  .dd-list {
+    max-height: 270px;
+    overflow-y: auto;
+    padding: 6px;
+    scrollbar-width: thin;
+    scrollbar-color: #2f2f44 transparent;
+  }
+  .dd-list::-webkit-scrollbar { width: 6px; }
+  .dd-list::-webkit-scrollbar-thumb { background: #2f2f44; border-radius: 999px; }
+  .dd-opt {
+    width: 100%;
+    background: transparent;
+    border: 0;
+    color: var(--text);
+    font: inherit;
+    font-size: 12px;
+    padding: 9px 10px;
+    border-radius: 7px;
+    text-align: left;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    cursor: pointer;
+    transition: background .12s, color .12s;
+  }
+  .dd-opt:hover, .dd-opt.is-active { background: var(--surface2); }
+  .dd-opt[aria-selected="true"] {
+    background: var(--accent-dim);
+    color: var(--accent);
+    font-weight: 600;
+  }
+  .dd-code { color: var(--muted); font-family: 'JetBrains Mono', monospace; font-size: 11px; flex-shrink: 0; }
+  .dd-opt[aria-selected="true"] .dd-code { color: var(--accent); }
+  .seg {
+    height: 44px;
+    display: inline-flex;
+    background: var(--surface2);
+    border: 1px solid var(--border);
+    border-radius: 9px;
+    padding: 3px;
+    gap: 2px;
+    align-items: center;
+  }
+  .seg button {
+    height: 36px;
+    background: transparent;
+    border: 0;
+    color: var(--muted);
+    font: inherit;
+    font-size: 12px;
+    padding: 0 12px;
+    border-radius: 6px;
+    cursor: pointer;
+    white-space: nowrap;
+    transition: background .16s var(--ease), color .16s var(--ease);
+  }
+  .seg button[aria-pressed="true"] {
+    background: #242436;
+    color: var(--text);
+    font-weight: 600;
+  }
+  .gen-btn {
+    height: 44px;
+    padding: 0 24px;
+    border: 0;
+    border-radius: 9px;
+    background: var(--accent);
+    color: #070b08;
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-weight: 700;
+    font-size: 14px;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    box-shadow: 0 8px 24px rgba(57, 211, 83, 0.2);
+    transition: transform .15s var(--ease), filter .15s var(--ease), box-shadow .2s var(--ease);
+  }
+  .gen-btn:hover { filter: brightness(1.08); transform: translateY(-1px); }
+  .gen-btn:active { transform: translateY(0) scale(0.98); }
+  .result-box {
+    background: var(--bg);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 22px;
+    display: grid;
+    gap: 20px;
+  }
+  .name-hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    flex-wrap: wrap;
+    min-height: 64px;
+  }
+  .full-name {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-size: clamp(28px, 4vw, 38px);
+    font-weight: 700;
+    letter-spacing: -0.025em;
+    line-height: 1.15;
+    color: #fff;
+  }
+  .full-name.is-pop { animation: popIn .22s var(--ease); }
+  @keyframes popIn {
+    from { opacity: 0.35; transform: translateY(4px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+  .sub-meta {
+    font-size: 12px;
+    color: var(--muted);
+    margin-top: 6px;
+  }
+  .parts-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+  }
+  .part-item {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 9px;
+    padding: 13px 14px;
+    cursor: pointer;
+    text-align: left;
+    color: var(--text);
+    font: inherit;
+    min-height: 68px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    transition: border-color .16s var(--ease), background .16s var(--ease);
+  }
+  .part-item:hover { border-color: var(--accent2); background: var(--surface2); }
+  .part-k { font-size: 10px; color: var(--muted); text-transform: uppercase; letter-spacing: 0.06em; }
+  .part-v {
+    font-size: 13px;
+    font-weight: 600;
+    margin-top: 5px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+  .part-item.copied { border-color: var(--accent); }
+  .part-item.copied .part-k { color: var(--accent); }
+  .langs-grid {
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: 10px;
+  }
+  .lang-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 14px 16px;
+    text-decoration: none;
+    color: var(--text);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    min-height: 70px;
+    transition: border-color .18s var(--ease), transform .18s var(--ease);
+  }
+  .lang-card:hover { border-color: var(--accent); transform: translateY(-2px); }
+  .lang-name { font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; font-weight: 600; font-size: 14px; }
+  .lang-cmd { font-family: 'JetBrains Mono', monospace; font-size: 11px; color: var(--accent2); margin-top: 6px; }
+  .hint { font-size: 11px; color: var(--muted); text-align: center; margin-top: 4px; }
+  kbd {
+    background: var(--surface2);
+    border: 1px solid var(--border-hi);
+    border-radius: 4px;
+    padding: 1px 6px;
+    font-size: 11px;
+    color: var(--text);
+  }
+  @media (max-width: 860px) {
+    .controls { grid-template-columns: 1fr 1fr; }
+    .controls .field:first-child, .controls .gen-btn { grid-column: 1 / -1; }
+    .stats-row, .parts-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .langs-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  }
+  @media (max-width: 540px) {
+    .controls { grid-template-columns: 1fr; }
+    .seg { width: 100%; justify-content: space-between; }
+    .seg button { flex: 1; }
+    .langs-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after { animation: none !important; transition: none !important; }
+  }
+</style>
+</head>
+<body>
+<div class="container">
+  <header class="header">
+    <div class="brand">
+      <div class="logo-badge">F+</div>
+      <div>
+        <h1>FakerPluss</h1>
+        <div class="subtitle">Real first &amp; last names across 231 countries</div>
+      </div>
+    </div>
+    <div class="header-links">
+      <a class="pill-link" href="https://github.com/MorhPanel/FakerPluss" target="_blank" rel="noopener">GitHub</a>
+      <a class="pill-link primary" href="https://github.com/MorhPanel/FakerPluss/releases/latest" target="_blank" rel="noopener">Download v1.0.0</a>
+    </div>
+  </header>
+
+  <section class="stats-row">
+    <div class="stat-card"><div class="stat-val">231</div><div class="stat-lbl">Countries &amp; Mix</div></div>
+    <div class="stat-card"><div class="stat-val">1.87M</div><div class="stat-lbl">First Names</div></div>
+    <div class="stat-card"><div class="stat-val">2.18M</div><div class="stat-lbl">Last Names</div></div>
+    <div class="stat-card"><div class="stat-val">5</div><div class="stat-lbl">Languages</div></div>
+  </section>
+
+  <main class="card">
+    <div class="controls">
+      <div class="field">
+        <label id="localeLabel">Country / Locale</label>
+        <div class="dropdown" id="localeDropdown">
+          <button type="button" class="dd-trigger" id="ddTrigger" aria-haspopup="listbox" aria-expanded="false" aria-labelledby="localeLabel ddCurrent">
+            <span id="ddCurrent">Global Mix (All Countries)</span>
+            <svg class="dd-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>
+          </button>
+          <div class="dd-menu" id="ddMenu" hidden>
+            <div class="dd-search-wrap">
+              <input class="dd-search" id="ddSearch" type="text" placeholder="Search country or code (US, DE, RU, JP...)" autocomplete="off">
+            </div>
+            <div class="dd-list" id="ddList" role="listbox" tabindex="-1"></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="field">
+        <label>Gender</label>
+        <div class="seg" id="genderSeg" role="group" aria-label="Gender">
+          <button type="button" data-val="any" aria-pressed="true">Any</button>
+          <button type="button" data-val="male" aria-pressed="false">Male</button>
+          <button type="button" data-val="female" aria-pressed="false">Female</button>
+        </div>
+      </div>
+
+      <div class="field">
+        <label>Format</label>
+        <div class="seg" id="scriptSeg" role="group" aria-label="Format">
+          <button type="button" data-val="native" aria-pressed="true">Original</button>
+          <button type="button" data-val="ascii" aria-pressed="false">Latin (ASCII)</button>
+        </div>
+      </div>
+
+      <button type="button" class="gen-btn" id="genBtn">Generate</button>
+    </div>
+
+    <div class="result-box">
+      <div class="name-hero">
+        <div>
+          <div class="full-name" id="fullName">Loading...</div>
+          <div class="sub-meta" id="subMeta">Initializing locale data</div>
+        </div>
+        <button type="button" class="pill-link" id="copyAllBtn">Copy JSON</button>
+      </div>
+
+      <div class="parts-grid">
+        <button type="button" class="part-item" data-copy="first"><div class="part-k">First Name</div><div class="part-v" id="outFirst">—</div></button>
+        <button type="button" class="part-item" data-copy="last"><div class="part-k">Last Name</div><div class="part-v" id="outLast">—</div></button>
+      </div>
+    </div>
+  </main>
+
+  <section class="langs-grid">
+    <a class="lang-card" href="https://github.com/MorhPanel/FakerPluss/tree/main/packages/python" target="_blank" rel="noopener">
+      <div class="lang-name">Python</div>
+      <div class="lang-cmd">Zero-dep wheel</div>
+    </a>
+    <a class="lang-card" href="https://github.com/MorhPanel/FakerPluss/tree/main/packages/js" target="_blank" rel="noopener">
+      <div class="lang-name">JS / TypeScript</div>
+      <div class="lang-cmd">ESM + types</div>
+    </a>
+    <a class="lang-card" href="https://github.com/MorhPanel/FakerPluss/tree/main/packages/go" target="_blank" rel="noopener">
+      <div class="lang-name">Go</div>
+      <div class="lang-cmd">go:embed module</div>
+    </a>
+    <a class="lang-card" href="https://github.com/MorhPanel/FakerPluss/tree/main/packages/rust" target="_blank" rel="noopener">
+      <div class="lang-name">Rust</div>
+      <div class="lang-cmd">Static crate</div>
+    </a>
+    <a class="lang-card" href="https://github.com/MorhPanel/FakerPluss/tree/main/packages/cpp" target="_blank" rel="noopener">
+      <div class="lang-name">C++17</div>
+      <div class="lang-cmd">CMake library</div>
+    </a>
+  </section>
+
+  <div class="hint">Press <kbd>Space</kbd> to generate · Click any card to copy</div>
+</div>
+
+<script type="module">
+import { Faker, Gender } from "./lib/core.js";
+import { Locale } from "./lib/locales.js";
+
+const displayNames = typeof Intl !== "undefined" && Intl.DisplayNames
+  ? new Intl.DisplayNames(["en"], { type: "region" })
+  : null;
+
+const allCodes = Object.values(Locale);
+const realCodes = allCodes.filter(c => c !== Locale.MIXED);
+const options = [
+  { code: Locale.MIXED, label: "Global Mix (All Countries)", search: "mixed global random all" },
+  ...realCodes.map(code => {
+    let name = code;
+    try {
+      if (displayNames) name = displayNames.of(code) || code;
+    } catch {}
+    return { code, label: name, search: `${code} ${name}`.toLowerCase() };
+  })
+];
+
+const cache = new Map();
+const mixedPool = ["US", "GB", "DE", "FR", "ES", "BR", "RU", "JP", "KR", "IN", "IT", "PL"];
+let selectedCode = Locale.MIXED;
+let selectedGender = Gender.Any;
+let useAscii = false;
+let currentRecord = { first: "", last: "", full: "", locale: "US" };
+let filtered = options;
+let activeIdx = 0;
+
+const ddTrigger = document.getElementById("ddTrigger");
+const ddCurrent = document.getElementById("ddCurrent");
+const ddMenu = document.getElementById("ddMenu");
+const ddSearch = document.getElementById("ddSearch");
+const ddList = document.getElementById("ddList");
+const fullNameEl = document.getElementById("fullName");
+const subMetaEl = document.getElementById("subMeta");
+const outFirst = document.getElementById("outFirst");
+const outLast = document.getElementById("outLast");
+const genBtn = document.getElementById("genBtn");
+const copyAllBtn = document.getElementById("copyAllBtn");
+
+async function loadLocale(code) {
+  if (cache.has(code)) return cache.get(code);
+  const mod = await import(`./lib/locales/${code}.js`);
+  const faker = new Faker([mod.default]);
+  cache.set(code, faker);
+  return faker;
+}
+
+function renderList() {
+  const frag = document.createDocumentFragment();
+  filtered.forEach((opt, idx) => {
+    const btn = document.createElement("button");
+    btn.type = "button";
+    btn.className = "dd-opt" + (idx === activeIdx ? " is-active" : "");
+    btn.setAttribute("role", "option");
+    btn.setAttribute("aria-selected", String(opt.code === selectedCode));
+    btn.dataset.code = opt.code;
+    const left = document.createElement("span");
+    left.textContent = opt.label;
+    const right = document.createElement("span");
+    right.className = "dd-code";
+    right.textContent = opt.code;
+    btn.append(left, right);
+    btn.onclick = () => selectLocale(opt.code);
+    frag.appendChild(btn);
+  });
+  ddList.replaceChildren(frag);
+}
+
+function openMenu() {
+  ddMenu.hidden = false;
+  ddTrigger.setAttribute("aria-expanded", "true");
+  ddSearch.value = "";
+  filtered = options;
+  activeIdx = Math.max(0, filtered.findIndex(o => o.code === selectedCode));
+  renderList();
+  const activeEl = ddList.children[activeIdx];
+  if (activeEl) activeEl.scrollIntoView({ block: "nearest" });
+  ddSearch.focus();
+}
+
+function closeMenu() {
+  ddMenu.hidden = true;
+  ddTrigger.setAttribute("aria-expanded", "false");
+}
+
+async function selectLocale(code) {
+  selectedCode = code;
+  const opt = options.find(o => o.code === code);
+  ddCurrent.textContent = code === Locale.MIXED ? "Global Mix (All Countries)" : `${opt.label} (${code})`;
+  closeMenu();
+  await generate();
+}
+
+async function generate() {
+  const targetCode = selectedCode === Locale.MIXED
+    ? realCodes[Math.floor(Math.random() * realCodes.length)]
+    : selectedCode;
+  try {
+    const faker = await loadLocale(targetCode);
+    const first = faker.firstName(targetCode, selectedGender, useAscii);
+    const last = faker.lastName(targetCode, useAscii);
+    const full = `${first} ${last}`;
+    currentRecord = { first, last, full, locale: targetCode };
+    fullNameEl.classList.remove("is-pop");
+    void fullNameEl.offsetWidth;
+    fullNameEl.textContent = full;
+    fullNameEl.classList.add("is-pop");
+    const opt = options.find(o => o.code === targetCode);
+    const genderLabel = selectedGender === "any" ? "Any gender" : (selectedGender === "male" ? "Male" : "Female");
+    subMetaEl.textContent = `${opt ? opt.label : targetCode} (${targetCode}) · ${useAscii ? "Latin (ASCII)" : "Original script"} · ${genderLabel}`;
+    outFirst.textContent = first;
+    outLast.textContent = last;
+  } catch {
+    const fallbackCode = mixedPool[Math.floor(Math.random() * mixedPool.length)];
+    if (fallbackCode !== targetCode) {
+      const faker = await loadLocale(fallbackCode);
+      const first = faker.firstName(fallbackCode, selectedGender, useAscii);
+      const last = faker.lastName(fallbackCode, useAscii);
+      currentRecord = {
+        first,
+        last,
+        full: `${first} ${last}`,
+        locale: fallbackCode,
+      };
+      fullNameEl.textContent = currentRecord.full;
+      outFirst.textContent = first;
+      outLast.textContent = last;
+    }
+  }
+}
+
+ddTrigger.onclick = () => {
+  if (ddMenu.hidden) openMenu();
+  else closeMenu();
+};
+
+ddSearch.oninput = () => {
+  const q = ddSearch.value.trim().toLowerCase();
+  filtered = q ? options.filter(o => o.search.includes(q)) : options;
+  activeIdx = 0;
+  renderList();
+};
+
+ddSearch.onkeydown = e => {
+  if (e.key === "ArrowDown") {
+    e.preventDefault();
+    if (filtered.length) activeIdx = (activeIdx + 1) % filtered.length;
+    renderList();
+    ddList.children[activeIdx]?.scrollIntoView({ block: "nearest" });
+  } else if (e.key === "ArrowUp") {
+    e.preventDefault();
+    if (filtered.length) activeIdx = (activeIdx - 1 + filtered.length) % filtered.length;
+    renderList();
+    ddList.children[activeIdx]?.scrollIntoView({ block: "nearest" });
+  } else if (e.key === "Enter" && filtered[activeIdx]) {
+    e.preventDefault();
+    selectLocale(filtered[activeIdx].code);
+  } else if (e.key === "Escape") {
+    closeMenu();
+    ddTrigger.focus();
+  }
+};
+
+document.addEventListener("click", e => {
+  if (!document.getElementById("localeDropdown").contains(e.target)) closeMenu();
+});
+
+for (const btn of document.querySelectorAll("#genderSeg button")) {
+  btn.onclick = () => {
+    selectedGender = btn.dataset.val;
+    for (const b of document.querySelectorAll("#genderSeg button")) {
+      b.setAttribute("aria-pressed", String(b === btn));
+    }
+    generate();
+  };
+}
+
+for (const btn of document.querySelectorAll("#scriptSeg button")) {
+  btn.onclick = () => {
+    useAscii = btn.dataset.val === "ascii";
+    for (const b of document.querySelectorAll("#scriptSeg button")) {
+      b.setAttribute("aria-pressed", String(b === btn));
+    }
+    generate();
+  };
+}
+
+for (const item of document.querySelectorAll(".part-item")) {
+  item.onclick = async () => {
+    const val = currentRecord[item.dataset.copy];
+    if (!val) return;
+    await navigator.clipboard.writeText(val).catch(() => {});
+    item.classList.add("copied");
+    setTimeout(() => item.classList.remove("copied"), 700);
+  };
+}
+
+copyAllBtn.onclick = async () => {
+  await navigator.clipboard.writeText(JSON.stringify(currentRecord, null, 2)).catch(() => {});
+  const old = copyAllBtn.textContent;
+  copyAllBtn.textContent = "Copied!";
+  setTimeout(() => { copyAllBtn.textContent = old; }, 900);
+};
+
+genBtn.onclick = generate;
+
+document.addEventListener("keydown", e => {
+  if (e.code === "Space" && ddMenu.hidden && document.activeElement?.tagName !== "INPUT" && document.activeElement?.tagName !== "BUTTON") {
+    e.preventDefault();
+    generate();
+  }
+});
+
+generate();
+</script>
+</body>
+</html>

@@ -1,0 +1,2 @@
+const row: string = `VG	Keith|Peter|Dean|Dion|Eldred|Elvet|Eric|Erroll|Greg|Guy|Jmaal|Jerry|John|Karl|Keita|Lindel|Mario|Matthew|Ralston|Robert|Robin|Steve|Willis	Ashley|Chantel|Elinah|Tahesia		Barker|Todman|Alexander|Arneborg|Augustine|Cline|Crabbe|Crook|Fraser|Greenaway|Harrigan Scott|Henry|Hill|Hirst|Hodge|Kelly|Malone|Matthias|Meyers|Molyneaux|Phillip|Rhymer|Scatliffe|Shirley|Tattersall|Thomas|Varlack`;
+export default row;

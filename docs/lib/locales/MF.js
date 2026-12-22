@@ -1,0 +1,2 @@
+const row = `MF	Alain|Arnel|Daniel|Frantz|Jules|Louis|Marc Gerald|Michel|Philippe|Raphael|Steven	Bernadette|Valérie~Valerie|Angeline|Annick|Audrey|Dominique|Marie Dominique|Martine|Melissa		Beldor|Charville|Cocks|Damaseau|Daniel|Davis|Fonrose|Gibbs|Gil|Gros Desormeaux|Gumbs|Laurence|Louisy|Menard|Mussington|Nicolas Rembotte|Petit|Philidor|Pétrus~Petrus|Ramphort|Richardson|Sanchez Orosco|Venthou Dumaine`;
+export default row;
