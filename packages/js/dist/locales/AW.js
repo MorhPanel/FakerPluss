@@ -1,0 +1,2 @@
+const row = `AW	Daniel|Dylan|Dyllan|Kevin|Keven|Austin|Bito|Carl|Davy|Fiderd|Gerard|Hubert|Jan|Javier|Jayme|Jeffrey|Jemal|Kim|Lucien|Miguel|Mikel|Peppie|Richard|Roger|Thijs	Alysha|Isabella|Isabelle|Emily|Emely|Allyson|Daniella|Lia|Luz Marina|Monica|Nicole|Roshendra|Roswitha|Yvette		Bisslik|Dirksz|Faro|Geerman|Henriquez|Janssen|Jurriens|Lopez|Maduro|Mata|Melis|Nedd|Pimentel|Ponson|Reynierse|Rodriguez|Roodzant|Schreuders|Thomas|Thuis|Vis|Visser|Vrolijk|Wanga|Wester|de Windt|le Grand|van Vliet|van den Berg|van der Velden`;
+export default row;

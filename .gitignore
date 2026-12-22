@@ -1,0 +1,14 @@
+raw/
+__pycache__/
+*.pyc
+.DS_Store
+packages/rust/target/
+packages/js/node_modules/
+packages/cpp/build/
+packages/python/build/
+packages/python/dist/
+packages/python/*.egg-info/
+releases/
+tests/
+*test*.*
+
